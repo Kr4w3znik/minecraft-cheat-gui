@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.cheatgui.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ClientTickMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
